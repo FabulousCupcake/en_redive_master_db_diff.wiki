@@ -5,7 +5,7 @@ This can be found easily in one of the rows in [clan_battle_period.csv].
 
 | Column | Description | Remark |
 | - | - | - |
-| `start_time` | CB starts | It's one hour early of reset — make sure to adjust for it if you need to use this. |
+| `start_time` | CB starts | It's one hour early to daily reset. |
 | `end_time` | CB ends | |
 | `interval_start` | Tallying mode start | _Always identical to `end_time`_ |
 | `interval_end` | Tallying mode ends | _Always identical with `result_start`_ |
