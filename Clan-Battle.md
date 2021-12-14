@@ -15,8 +15,12 @@ This can be found easily in one of the rows in [clan_battle_period.csv].
 
 ## Score Multiplier
 This can be found in [clan_battle_boss_group.csv] in the `score_coefficient` column.  
-`clan_battle_boss_group_id` is in the following format: `1XXXYYY`, where `X` is the Clan Battle number, and `Y` is the stage.  
-`order_num` is the boss number of said stage/lap.
+
+* `clan_battle_boss_group_id` is in the following format: `1XXXYYY`, where:
+  * `XXX` is the Clan Battle number
+  * `YYY` is the stage
+* `order_num` is the boss number of said stage/lap.
+* e.g.: `1011002`, `3` would be Clan Battle `011`, Stage `002`, Boss `3`.
 
 ## Laps and Stages
 Can be found in [clan_battle_map_data.csv].
