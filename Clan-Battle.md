@@ -10,8 +10,8 @@ This can be found easily in one of the rows in [clan_battle_period.csv].
 | `interval_start` | Tallying mode start | _Always identical to `end_time`_ |
 | `interval_end` | Tallying mode ends | _Always identical with `result_start`_ |
 | `calc_start` | ? | _Always identical to `end_time`_ |
-| `result_start` | Final leaderboards visible | CB rewards are also handed out here. |
-| `result_end` | Final leaderboards hidden | So far, this has always matched with the next CB `start_time`, so it can be interpreted as such. |
+| `result_start` | Leaderboards visible | CB rewards are also handed out here. |
+| `result_end` | Leaderboards hidden | So far, this has always matched with the next CB `start_time`, so it can be interpreted as such. |
 
 
 
