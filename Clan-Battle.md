@@ -30,6 +30,7 @@ Can be found in [clan_battle_map_data.csv].
 This is defined in [clan_battle_boss_group.csv] and [enemy_parameter.csv].
 
 First look for `clan_battle_boss_group_id` + `order_num` to identify the CB number, Stage, and Boss number.
+
 The `wave_group_id` column associated with that row is the id that you can then look up in [enemy_parameter.csv] to get the boss properties.
 
 [clan_battle_period.csv]: /FabulousCupcake/en_redive_master_db_diff/blob/master/clan_battle_period.csv
