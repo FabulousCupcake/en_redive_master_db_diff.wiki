@@ -7,8 +7,8 @@ This can be found easily in one of the rows in [clan_battle_period.csv].
 | - | - | - |
 | `start_time` | CB starts | It's one hour early to daily reset. |
 | `end_time` | CB ends | |
-| `interval_start` | Tallying mode start | _Always identical to `end_time`_ |
-| `interval_end` | Tallying mode ends | _Always identical with `result_start`_ |
+| `interval_start` | Tallying start | _Always identical to `end_time`_ |
+| `interval_end` | Tallying ends | _Always identical with `result_start`_ |
 | `calc_start` | ? | _Always identical to `end_time`_ |
 | `result_start` | Ranking visible | CB rewards are also handed out here. |
 | `result_end` | Ranking hidden | So far, this has always matched with the next CB `start_time`, so it can be interpreted as such. |
