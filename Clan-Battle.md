@@ -3,7 +3,7 @@ This page will list / detail from which table you can read certain Clan Battle p
 ## Date
 This can be found easily in one of the rows in [clan_battle_period.csv].
 
-| Column | Description        | Remark |
+| Column | &nbsp; Description &nbsp; | Remark |
 | - | - | - |
 | `start_time` | CB starts | It's one hour early to daily reset. |
 | `end_time` | CB ends | |
