@@ -1,1 +1,1 @@
-Welcome to the en_redive_master_db_diff wiki!
+Please check the sidebar for list of contents.
