@@ -35,7 +35,8 @@ We can match this id in the detail table to see its rewards.
 | `character_name` |  |
 | `description` |  |
 
-The interesting bit here is `reward_id` and `reward_num`. A common reward id is `91002`, which is the id for Jewels.
+The interesting bit here is `reward_id` and `reward_num`.  
+The most common reward id is `91002`, which is the id for Jewels.
 
 [login_bonus_data.csv]: /FabulousCupcake/en_redive_master_db_diff/blob/master/login_bonus_data.csv
 [login_bonus_detail.csv]: /FabulousCupcake/en_redive_master_db_diff/blob/master/login_bonus_detail.csv
