@@ -2,7 +2,7 @@ The relevant tables for this are [login_bonus_data.csv] and [login_bonus_detail.
 
 ## Reading
 Let's take a look at both tables separately.  
-The `data` table lists the big events
+The `data` table lists the events:
 
 ### `login_bonus_data`
 | Column | Remark |
@@ -19,7 +19,7 @@ The `data` table lists the big events
 | `adv_play_type` |  |
 | `count_type` |  |
 
-The important bits of data here are the id and the dates, nothing much.  
+The important bits here are the id and the dates.  
 We can match this id in the detail table to see its rewards.
 
 ### `login_bonus_detail`
