@@ -32,7 +32,7 @@ These seems to be leftovers, and it's unclear why they're not removed / cleaned 
 As the matching banner id is up in the EN priconne, an update will update its date (from 2019) to current date.  
 This gives us some idea about the future banner pattern / prediction, albeit a somewhat weak one.
 
-You may also take a look at [gacha_data.csv], which is less condensed, but gives more data (such as banner name) with quite a bit of repetition.
+You may also want to take a look at [gacha_data.csv], which is less condensed, but gives more data (such as banner name) with quite a bit of repetition.
 
 [banner.csv]: /FabulousCupcake/en_redive_master_db_diff/blob/master/banner.csv
 [gacha_data.csv]: /FabulousCupcake/en_redive_master_db_diff/blob/master/gacha_data.csv
